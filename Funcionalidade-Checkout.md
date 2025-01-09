@@ -1,0 +1,1 @@
+# Explicação da funcionalidade de Checkout
